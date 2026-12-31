@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "blackmc_sniper",
+  "version": "${version}",
+  "name": "BlackMC Sniper",
+  "description": "Powiadamia o Kilofie Wartownika w otwartym AH za ustawiony limit.",
+  "authors": ["ChatGPT"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.blackmcsniper.BlackMCSniper"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
